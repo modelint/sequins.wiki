@@ -12,7 +12,7 @@
 
 #### Classes
 
-+ [[Actor]]
++ [[Bead Specification]]
 
 
 #### Relationships
