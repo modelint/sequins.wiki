@@ -6,9 +6,9 @@
 
 ---
 
-### [[Model Debugger Domain]]
+### [[Sequence Diagram Domain]]
 
-#### [Class Diagram](https://github.com/modelint/model-execution/blob/main/documentation/models/mdebug.pdf)
+#### [Class Diagram]()
 
 #### Classes
 
