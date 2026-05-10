@@ -19,3 +19,9 @@ A descriptive name such as "door" or "landing gear".
 The fixed height and width required to display the Symbol.
 
 **Type:** Rectangle
+
+#### Address
+
+Where the symbol can be found. This could be a URL or path depending on the platform.
+
+**Type:** URL
