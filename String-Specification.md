@@ -1,4 +1,4 @@
-The kinds of [[Beads]], if any, that may be attached to a [[String]] as well as the name of a String are established by a _string specification_. Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's specification.
+The kinds of [[Bead]]s, if any, that may be attached to a [[String]] as well as the name of a String are established by a _string specification_. Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's specification.
 
 The name of each String is also determined, at least in part, by its specification as well.
 
