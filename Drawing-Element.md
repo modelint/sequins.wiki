@@ -1,0 +1,1 @@
+Any element that can be represented by a Symbol is considered a Drawing Element. For now at least this includes 
