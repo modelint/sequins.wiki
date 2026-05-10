@@ -6,7 +6,7 @@ We can think of our bead specifications as the kinds of beads that can be attach
 
 
 ### Identifiers
-1. ID
+1. Name
 
 ### Attributes
 
