@@ -1,0 +1,5 @@
+Let's say that some actor is involved an a chronological sequence of interactions among other actors.
+
+We can visualize the timeline where that actor emits and receives messages as a vertical line. This is referred to as a _lifeline_ in UML and SysML sequence diagramming terminology.  Here we will think of it as a _string_.
+
+In fact, the same actor can appear more than once in the same diagram. There is still only one actor, but it is often convenient to split that actor out as multiple strings so that we can minimize the number of strings overlapped when multiple actors are interacting with the same destination.
