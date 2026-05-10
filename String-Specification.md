@@ -11,7 +11,7 @@ For a sequence diagram let's say that some actor is involved an a chronological 
 
 We can visualize the timeline where that actor emits and receives messages as a vertical line. This is referred to as a _lifeline_ in UML and SysML sequence diagramming terminology.  Graphically we visualize it as a hanging _string_.
 
-There are various reasons why the same actor may need to appear in more than one string on the same diagram. Perhaps multiple instances of the actor are represented.  Or to prevent too many overlapping horizontal [[Threads]] it may be convenient to repeat the same actor in more than one horizontal position.  A user interface actor, for example, might be available on both the left and right sides of a diagram for easy access.
+There are various reasons why the same actor may need to appear in more than one string on the same diagram. Perhaps multiple instances of the actor are represented.  Or to prevent too many overlapping horizontal [[Thread]]s it may be convenient to repeat the same actor in more than one horizontal position.  A user interface actor, for example, might be available on both the left and right sides of a diagram for easy access.
 
 ### Identifiers
 1. Name
