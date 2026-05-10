@@ -13,3 +13,14 @@ In fact, the same actor can appear more than once in the same diagram. There is 
 So we make a distinction between a String Specification and the horizontal placement of each correponding String.
 
 Let's say that we have a String Specification defining a UI domain.  Since there are multiple interactions with the UI among many other Actors.
+
+### Identifiers
+1. Name
+
+### Attributes
+
+#### Name
+
+A descriptive name such as `UI` or `Aircraft`. In an xUML sequence diagram, the name may correspond to a class, esternal enitity, or domain name.
+
+**Type:** String Spec Name
