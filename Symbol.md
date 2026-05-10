@@ -1,15 +1,21 @@
 Both Beads and Strings are sometimes best visualized in symbolic form such as an icon, shape, animation or other media.
 
-A _symbol_ is any such media that may be used to visualize the name 
+A _symbol_ is any such media that may be used to visualize a String Specification or Bead Specification.
 
 
 ### Identifiers
-1. ID
+1. Name
 
 ### Attributes
 
-No non-referential attributes.
-
 #### Name
 
-**Type:** X, based on String
+A descriptive name such as "door" or "landing gear".
+
+**Type:** Name -> String
+
+#### Size
+
+The fixed height and width required to display the Symbol.
+
+**Type:** Rectangle
