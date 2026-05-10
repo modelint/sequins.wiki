@@ -1,3 +1,6 @@
+The kinds of Beads, if any, that can be attached to a String as well as the name of the String are established by a String Specification.
+
+
 Let's say that some actor is involved an a chronological sequence of interactions among other actors.
 
 We can visualize the timeline where that actor emits and receives messages as a vertical line. This is referred to as a _lifeline_ in UML and SysML sequence diagramming terminology.  Here we will think of it as a _string_.
