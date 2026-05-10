@@ -16,6 +16,7 @@
 + [[Bead Specification]]
 + [[String]]
 + [[String Specification]]
++ [[Symbol]]
 
 
 #### Relationships
