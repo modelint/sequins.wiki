@@ -2,7 +2,7 @@ A _bead_ represents the placement of a Bead Specification at some relative time 
 
 ### Identifiers
 1. ID
-2. Time
+2. Time + String - Two Beads may not coexist at the same relative time on the same String.
 
 ### Attributes
 
