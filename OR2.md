@@ -1,6 +1,6 @@
-## OR10 / Ordinal
+## OR2 / Ordinal
 
-[[Interaction]] before, after
+[[Column]] left, right
 
 ---
 
