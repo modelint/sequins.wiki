@@ -1,4 +1,8 @@
-The kinds of Beads, if any, that can be attached to a String as well as the name of a String are established by a String Template.
+The kinds of [[Beads]], if any, that may be attached to a [[String]] as well as the name of a String are established by a String Template. Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's specification.
+
+The name of each String is also determined, at least in part, by its specification as well.
+
+### Use case:
 
 For a sequence diagram let's say that some actor is involved an a chronological sequence of interactions among other actors.
 
