@@ -14,6 +14,7 @@
 
 + [[Bead]]
 + [[Bead Specification]]
++ [[Drawing Element]]
 + [[String]]
 + [[String Specification]]
 + [[Symbol]]
