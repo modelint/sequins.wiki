@@ -12,6 +12,6 @@ We can think of our bead specifications as the kinds of beads that may be attach
 
 #### Name
 
+Defines what what is occuring when a Bead is present, a state name, for example.
 
-
-**Type:** X, based on String
+**Type:** Bead Name, based on String
