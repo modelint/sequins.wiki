@@ -1,5 +1,7 @@
 The _layout_ is intendend to be a single instance specifying initial or default values applying to the overall diagram.
 
+[[images/layout-10.png]]
+
 ### Identifiers
 1. Name
 
