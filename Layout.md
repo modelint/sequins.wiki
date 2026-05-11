@@ -9,7 +9,7 @@ The _layout_ is intendend to be a single instance specifying initial or default 
 
 #### ID
 
-There is only one instance, so we'll just use a standard ID such as LSPEC1.
+There is only one instance, so we'll just use a standard ID such as L1.
 
 **Type:** Layout ID
 
