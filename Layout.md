@@ -3,9 +3,15 @@ The _layout_ is intendend to be a single instance specifying initial or default 
 [[images/layout-10.png]]
 
 ### Identifiers
-1. Name
+1. ID
 
 ### Attributes
+
+#### ID
+
+There is only one instance, so we'll just use a standard ID such as L1.
+
+**Type:** Layout ID
 
 #### Min bead separation
 
