@@ -8,7 +8,7 @@
 
 ### [[Sequence Diagram Domain]]
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/sequence/tree/main/documentation/models/bead.pdf)
 
 #### Classes
 
