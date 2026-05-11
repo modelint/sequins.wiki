@@ -6,7 +6,7 @@
 
 ---
 
-### [[Sequence Diagram Domain]]
+### [[Bead Curtain Diagram Domain]]
 
 #### [Class Diagram](https://github.com/modelint/sequence/tree/main/documentation/models/bead.pdf)
 
