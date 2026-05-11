@@ -1,5 +1,7 @@
 The _layout_ is intendend to be a single instance specifying initial or default values applying to the overall diagram.
 
+[[images/layout-10.png]]
+
 ### Identifiers
 1. Name
 
@@ -7,12 +9,19 @@ The _layout_ is intendend to be a single instance specifying initial or default 
 
 #### Min bead separation
 
-The distance between two adjacent [[Beads]] on the same [[String]] should not be so small that they are right on top of each other. So we define a safe margin to keep them clearly separated.
+The distance between two adjacent [[Bead]]s on the same [[String]] should not be so small that they are right on top of each other. So we define a safe margin to keep them clearly separated.
 
 **Type:** Distance
 
 #### Min string span
 
-The distance between two adjacent [[Beads]] on the same [[String]] should not be so small that they are right on top of each other. So we define a safe margin to keep them clearly separated.
+The distance between two adjacent Beads on the same String should not be so small that they are right on top of each other. So we define a safe margin to keep them clearly separated.
 
 **Type:** Distance
+
+#### Min bead size
+
+The mimimum height and width of a Bead.
+
+**Type:** Rectangle
+
