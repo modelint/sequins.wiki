@@ -12,12 +12,18 @@
 
 #### Classes
 
++ [[Bare String]]
 + [[Bead]]
++ [[Bead Knot]]
 + [[Bead Specification]]
-+ [[Drawing Element]]
++ [[Beaded String]]
++ [[Gap Knot]]
++ [[Knot]]
++ [[Layout]]
 + [[String]]
 + [[String Specification]]
-+ [[Symbol]]
++ [[Thread]]
+
 
 
 #### Relationships
