@@ -12,10 +12,14 @@ But the geometry of sequence diagrams aren't well suited to the spreadsheet meta
 
 It appears that a beaded curtain metaphor best describes the overall geometry of sequence and possibly similar diagram types.
 
-Visualize a left to right series of strings hanging down where each string adorned by various types of beads.
+Visualize a left to right series of [[String]]s hanging down where each string adorned by various types of [[Bead]]s.
 
-Each actor's lifeline is drawn as a string and the states are represented as beads.
+Each actor's lifeline is drawn as a string with the states represented as beads.
 
-We can push the metaphor a bit and imagine threads running horizontally connecting from one string or bead to another to express sequence diagram interactions.
+We can push the metaphor a bit and imagine [[Thread]]s running horizontally connecting from one string or bead to another to express sequence diagram interactions.
+
+Finally we can define [[Knot]]s to secure each thread on one end with a sliding grasp on the opposite end so that the diagram can easily adjust as more beads are added and moved around.
+
+The knots serve the same purpose as Flatland anchors (connection points on a node)
 
 
