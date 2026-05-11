@@ -22,4 +22,4 @@ Finally we can define [[Knot]]s to secure each thread on one end with a sliding 
 
 The knots serve the same purpose as Flatland [Anchored Stems](https://github.com/modelint/flatland-model-diagram-editor/wiki/binary-connectors) (connection points on a node)
 
-
+Describing the layout of a sequence diagram might seem a bit weird without using terms like actor, lifeline, message, etc. But our bead curtain semantics separates the two concerns (Sequence Diagram) and (Diagram Layout Geometry) so that we can adapt more readily to both variations in sequence diagramming standards and unrelated diagram types that share the same hanging string geometry.
