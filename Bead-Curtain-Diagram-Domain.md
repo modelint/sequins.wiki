@@ -6,5 +6,12 @@ In Shlaer-Mellor Executable UML (xUML), we use sequence diagrams primarily to il
 
 For our purposes we want to show the state of some instance's lifeline when a signal is emitted.  We also want to show the transition from one state to another as a consequence of a signal arrival.
 
+The [Flatland](https://github.com/modelint/flatland/wiki) diagram generator provides a spreadsheet metaphor layout cueing system for diagram types consisting of nodes and straight or 90 degree bending connections.  That's what we use to generate our class, state, domain, and class collaboration diagrams.
+
+But the geometry of sequence diagrams aren't well suited to the spreadsheet metaphor. So we need something else.
+
+It appears that a beaded curtain metaphor best describes sequence and possibly similar diagram types.
+
+The key idea is that we have a series of strings hanging down with each string adorned by various types of beads.
 
 
