@@ -17,7 +17,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Elevator cabn example]() | Leon Starr | 2026-5-11 | 2026-5-11 | 0.1 | PDF | 
+| 1   | [Elevator cabin example]() | Leon Starr | 2026-5-11 | 2026-5-11 | 0.1 | PDF | 
 
 
      
