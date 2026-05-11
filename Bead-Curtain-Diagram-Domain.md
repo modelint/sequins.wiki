@@ -20,6 +20,6 @@ We can push the metaphor a bit and imagine [[Thread]]s running horizontally conn
 
 Finally we can define [[Knot]]s to secure each thread on one end with a sliding grasp on the opposite end so that the diagram can easily adjust as more beads are added and moved around.
 
-The knots serve the same purpose as Flatland anchors (connection points on a node)
+The knots serve the same purpose as Flatland [Anchored Stems](https://github.com/modelint/flatland-model-diagram-editor/wiki/binary-connectors) (connection points on a node)
 
 
