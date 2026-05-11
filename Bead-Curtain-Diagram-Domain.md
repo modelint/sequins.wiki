@@ -10,8 +10,12 @@ The [Flatland](https://github.com/modelint/flatland/wiki) diagram generator prov
 
 But the geometry of sequence diagrams aren't well suited to the spreadsheet metaphor. So we need something else.
 
-It appears that a beaded curtain metaphor best describes sequence and possibly similar diagram types.
+It appears that a beaded curtain metaphor best describes the overall geometry of sequence and possibly similar diagram types.
 
-The key idea is that we have a series of strings hanging down with each string adorned by various types of beads.
+Visualize a left to right series of strings hanging down where each string adorned by various types of beads.
+
+Each actor's lifeline is drawn as a string and the states are represented as beads.
+
+We can push the metaphor a bit and imagine threads running horizontally connecting from one string or bead to another to express sequence diagram interactions.
 
 
