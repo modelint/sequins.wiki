@@ -9,4 +9,6 @@ To determine the location of a Thread when a diagram is being edited, resized, o
 
 A relative spacing is established using a similar method for both bead sides and bead gaps. The default value 0 refers to the center in both cases. We can evenly divide the the available distance into as many increments as possible without violating the minimum thread separation defined by the Layout.  Each offset value then is the number of increments past the center point going up or down. For example, 2 means two notches above the center while -2 means 2 notches below.
 
+It will not be possible to reduce the height of a Bead or gap between Beadswhere Knots have been established beyond the point where the Thread heights would overlap. In other words, you cannot squash Threads so close together that they overlap one another.
+
 **Type:** Offset Increment -> Integer
