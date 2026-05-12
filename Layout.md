@@ -3,9 +3,15 @@ The _layout_ is intendend to be a single instance specifying initial or default 
 [[images/layout-10.png]]
 
 ### Identifiers
-1. Name
+1. ID
 
 ### Attributes
+
+#### ID
+
+There is only one instance, so we'll just use a standard ID such as L1.
+
+**Type:** Layout ID
 
 #### Min bead separation
 
@@ -24,4 +30,10 @@ The distance between two adjacent Beads on the same String should not be so smal
 The mimimum height and width of a Bead.
 
 **Type:** Rectangle
+
+#### Min thread separation
+
+The mimimum distance above and below a Thread where no text or other Thread may intrude.
+
+**Type:** Distance
 
