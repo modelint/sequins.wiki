@@ -1,13 +1,10 @@
-### [[Content Overview]]
+### [[Bead Curtain Diagram Domain]]
 ---
 #### [[Document Register]]
 
 ### Technical Notes
 
 ---
-
-### [[Bead Curtain Diagram Domain]]
-
 #### [Class Diagram](https://github.com/modelint/sequence/tree/main/documentation/models/bead.pdf)
 
 #### Classes
