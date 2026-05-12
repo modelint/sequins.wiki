@@ -1,6 +1,6 @@
-A _thread_ represents an interaction originating on one String leading to another. For now at least we do not support the idea of a String interacting with itself.
+A _thread_ represents an interaction originating on one [[String]] leading to another. For now at least we do not support the idea of a String interacting with itself.
 
-In a typical xUML use case, a Thread represents a signal issued from some state, represented by a Bead, toward a gap between two other Beads on a different string representing a transition between the states.  There are several other cases, but all examples of interactions of one sort or another.
+In a typical xUML use case, a Thread represents a signal issued from some state, represented by a [[Bead]], toward a gap between two other Beads on a different string representing a transition between the states.  There are several other cases, but all examples of interactions of one sort or another.
 
 Visually, a Thread is simply a directional line pointing from a location on one String to a location on some other String.
 
