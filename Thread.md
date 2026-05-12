@@ -21,7 +21,7 @@ The overall height of the Thread based on the minimum thread separation and the 
 
 #### Orientation
 
-Threads are directional, and either extend outward from the Knot or into the Knot. 
+Threads are directional, and either extend outward from the Knot or into the Knot. A value of 'knot' means that the Thread points toward the Knot.
 
 **Type:** Knot_String -> Symbol[ knot | string ]
 
