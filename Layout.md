@@ -31,3 +31,9 @@ The mimimum height and width of a Bead.
 
 **Type:** Rectangle
 
+#### Min thread separation
+
+The mimimum distance above and below a Thread where no text or other Thread may intrude.
+
+**Type:** Distance
+
