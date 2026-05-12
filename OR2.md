@@ -4,4 +4,4 @@
 
 ---
 
-Strings are layed out by numbered position from left to right
+Strings are layed out on a diagram by numbered position from left to right.
