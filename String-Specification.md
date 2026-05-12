@@ -1,6 +1,6 @@
 The kinds of [[Bead]]s, if any, that may be attached to a [[String]] as well as the name of a String are established by a _string specification_. Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's specification.
 
-We also distinguish between Strings that span the full height of a diagram and Partial Strings that span a subset of the height.
+We also distinguish between Strings that span the full height of a diagram and bounded Strings that span a subset of the height.
 
 The name of each String is also determined, at least in part, by its specification as well.
 
