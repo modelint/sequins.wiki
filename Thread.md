@@ -19,3 +19,9 @@ A Thread's material is just an extension of our textile metaphor referring to th
 
 The overall height of the Thread based on the minimum thread separation and the height of any associated label.
 
+#### Orientation
+
+Threads are directional, and either extend outward from the Knot or into the Knot. 
+
+**Type:** Knot_String -> Symbol[ knot | string ]
+
