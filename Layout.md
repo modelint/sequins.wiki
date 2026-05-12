@@ -36,4 +36,3 @@ The mimimum height and width of a Bead.
 The mimimum distance above and below a Thread where no text or other Thread may intrude.
 
 **Type:** Distance
-
