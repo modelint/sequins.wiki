@@ -5,7 +5,7 @@ In a typical xUML use case, a Thread represents a signal issued from some state,
 Visually, a Thread is simply a directional line pointing from a location on one String to a location on some other String.
 
 ### Identifiers
-1. Knot
+1. From string + To string
 
 ### Attributes
 
@@ -22,10 +22,3 @@ A Thread's material is just an extension of our textile metaphor referring to th
 #### Height
 
 The overall height of the Thread based on the minimum thread separation and the height of any associated label.
-
-#### Orientation
-
-Threads are directional, and either extend outward from the Knot or into the Knot. A value of 'knot' means that the Thread points toward the Knot.
-
-**Type:** Knot_String -> Symbol[ knot | string ]
-
