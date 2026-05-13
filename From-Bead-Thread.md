@@ -5,6 +5,10 @@ A Thread that originates from a Bead is attached to that Beed with a fixed knot.
 
 ### Attributes
 
-#### Name
+#### Fixed knot
 
-**Type:** X, based on String
+Relative spacing is established along each side of a Bead. The default value 0 refers to the center in both cases. We can evenly divide the available distance into as many increments as possible without violating the minimum thread separation defined by the Layout.  Each offset value then is the number of increments past the center point going up or down. For example, 2 means two notches above the center while -2 means 2 notches below.
+
+It will not be possible to reduce the height of a Bead or gap between Beads where fixed knot positions have been established beyond the point where the Thread heights would overlap. In other words, you cannot squash Threads so close together that they overlap one another.
+
+**Type:** Knot Position -> Integer
