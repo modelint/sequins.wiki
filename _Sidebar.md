@@ -18,7 +18,7 @@
 + [[Bead to Bare Thread]]
 + [[To Bead Thread]]
 + [[Beaded String]]
-+ [[Layout, L]]
++ [[Layout]]
 + [[String]]
 + [[String Specification]]
 + [[Thread]]
