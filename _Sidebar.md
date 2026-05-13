@@ -11,15 +11,18 @@
 
 + [[Bare String]]
 + [[Bead]]
-+ [[Bead Knot]]
 + [[Bead Specification]]
++ [[From Bead Thread]]
++ [[From Bare Thread]]
++ [[Bead to Bead Thread]]
++ [[Bead to Bare Thread]]
++ [[To Bead Thread]]
 + [[Beaded String]]
-+ [[Gap Knot]]
-+ [[Knot]]
-+ [[Layout]]
++ [[Layout, L]]
 + [[String]]
 + [[String Specification]]
 + [[Thread]]
+
 
 
 
