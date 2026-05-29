@@ -1,4 +1,4 @@
-### [[Bead Curtain Diagram Domain]]
+### [[Sequins Diagram Layout Domain]]
 ---
 #### [[Document Register]]
 
