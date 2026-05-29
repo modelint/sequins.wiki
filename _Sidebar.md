@@ -5,7 +5,7 @@
 ### Technical Notes
 
 ---
-#### [Class Diagram](https://github.com/modelint/sequence/tree/main/documentation/models/bead.pdf)
+#### [Class Diagram](https://github.com/modelint/sequins/tree/main/documentation/models/sequins.pdf)
 
 #### Classes
 
