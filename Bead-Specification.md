@@ -14,7 +14,7 @@ We can think of our bead specifications as the kinds of beads that may be attach
 
 Defines what what is occuring when a Bead is present, a state name, for example.
 
-**Type:** Bead Name, based on String
+**Type:** Bead Name -> String
 
 #### Height
 
