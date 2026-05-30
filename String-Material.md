@@ -1,4 +1,8 @@
-The kinds of [[Bead]]s, if any, that may be attached to a [[String]] as well as the name of a String are established by a _string specification_. Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's specification.
+The kinds of beads that may be placed on a String and the linear properties of the String itself are determined by its _string material_.
+
+For example, 
+
+Each individual String may feature different arrangements of Beads, but all of those Beads must be defined by that String's material.
 
 We also distinguish between Strings that span the full height of a diagram and bounded Strings that span a subset of the height.
 
