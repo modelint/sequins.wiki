@@ -9,13 +9,13 @@ For an xUML Sequence Diagram, for example, there is actually only one such bead 
 
 #### Min Size
 
-When the bead is drawn as a rectangle with interior text, this is the minimum width and height
+When the bead is drawn as a rectangle with interior text, this is the minimum width and height. So even if there is very little text inside the bead rectangle it won't be sized all the way down.  This feature can be overriden by the [[Layout]] or other parameters.
 
 **Type:** Rect Size
 
 #### Standard Size
 
-When the bead is drawn as a rectangle with interior text, this is the size to use when there is enough room for the interior text.  Otherwise the bead rectangle might be larger to accommodate the extra text.
+When the bead is drawn as a rectangle with interior text, this is the size to use when there is enough room for the interior text.  Otherwise the bead rectangle might be larger to accommodate the extra text.  This feature can be overidden by the [[Layout]] or other parameters.
 
 **Type:** Rect Size
 
