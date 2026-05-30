@@ -29,12 +29,6 @@
 + [[Thread Material]]
 + [[Thread to Bead Gap]]
 
---
-
-+ [[Beaded String]]
-
-
-
 
 #### Relationships
 
