@@ -1,0 +1,1 @@
+Sequins outputs a single _curtain diagram_ and typically this is a sequence diagram of some sort.
