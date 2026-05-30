@@ -32,7 +32,6 @@
 
 + [[Bare String]]
 + [[Bead]]
-+ [[Bead Specification]]
 + [[From Bead Thread]]
 + [[From Bare Thread]]
 + [[Bead to Bead Thread]]
@@ -41,7 +40,6 @@
 + [[Beaded String]]
 + [[Layout]]
 + [[String]]
-+ [[String Specification]]
 + [[Thread]]
 
 
