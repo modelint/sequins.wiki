@@ -31,11 +31,6 @@
 
 --
 
-+ [[From Bead Thread]]
-+ [[From Bare Thread]]
-+ [[Bead to Bead Thread]]
-+ [[Bead to Bare Thread]]
-+ [[To Bead Thread]]
 + [[Beaded String]]
 
 
