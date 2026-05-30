@@ -21,6 +21,7 @@
 + [[Layout]]
 + [[Material]]
 + [[String]]
++ [[String Color]]
 + [[String Material]]
 + [[Thread]]
 + [[Thread from Bead]]
