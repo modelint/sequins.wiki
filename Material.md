@@ -5,6 +5,8 @@ A kind of thing you are allowed to draw on a [[Curtain Diagram]] is a _material_
 
 ### Attributes
 
+Name that describes a notational element such as 'state', 'signal', and 'lifeline'.
+
 #### Name
 
 **Type:** Material Name -> Name
