@@ -11,4 +11,8 @@ A color name is unique only for the same [[Bead Material]].
 
 ### Attributes
 
-No non-referential attributes.
+#### Name
+
+In the xUML case, this will likely be a name constructed from two inputs, a class or relationship name and an instance id. A string like `Door:OPENING` or `R53:Assigning` could serve as names.
+
+**Type:** Bead Color Name -> Name
