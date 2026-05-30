@@ -1,4 +1,4 @@
-Sequins outputs all text and graphics as a single _curtain diagram_.  For now, at least, that will always be a Sequence Diagram conforming to some standard.                                  
+Sequins outputs all text and graphics as a single _curtain diagram_.  For now, at least, that will always be a sequence diagram conforming to some standard.                                  
 
 ### Identifiers
 1. ID
