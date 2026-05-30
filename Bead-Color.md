@@ -9,7 +9,7 @@ So a _bead color_ is not referring to an actual color, but a notational element 
 ### Identifiers
 1. Name + Bead material + Curtain style
 
-A color name is unique only for the same Bead Material.
+A color name is unique only for the same [[Bead Material]].
 
 ### Attributes
 
