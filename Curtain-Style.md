@@ -7,6 +7,6 @@ The specific notation and conventions used in the diagram are collectively defin
 
 #### Name
 
-A descriptive name such as 'xUML Sequence Diagram' or 'SysML v2 Sequence Diagram'.
+A descriptive name such as `xUML Sequence Diagram` or `SysML v2 Sequence Diagram`.
 
 **Type:** Curtain Style Name -> Name
