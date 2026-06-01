@@ -9,4 +9,6 @@ We assign a unique id, regardless of type, to each Element.
 
 #### Override color
 
+Colors are normally chosen by the model drawing layer, such as Tablet, which looks up a predefined style 
+
 **Type:** Color Name
