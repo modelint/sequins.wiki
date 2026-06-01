@@ -39,4 +39,6 @@ The mimimum distance above and below a Thread where no text or other Thread may 
 
 #### Thread color match
 
-If an override is specified for the source [[String]], Use this color also to override the default [[Thread]] color.
+If set, and there is an override is specified for the source [[String]], Use this color also to override the default [[Thread]] color. In this way all Threads emanating from the same String have matching colors that also match the String color.
+
+**Type:** Boolean
