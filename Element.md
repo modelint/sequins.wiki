@@ -3,7 +3,7 @@ Each unit of notation rendered at a specific location on a [[Curtain Diagram]] i
 ### Identifiers
 1. ID
 
-We assign a unique id, regardless of type, to each Element.
+We assign a unique id, regardless of type, to each Element. Technically, the ID is unique to a [[Curtain Diagram]] within the scope of a single digram rendering, but Sequins only manages and outputs a single diagram at a time so we can just use this single attribute as the effective identifier.
 
 ### Attributes
 
