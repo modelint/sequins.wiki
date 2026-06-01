@@ -1,4 +1,4 @@
-The kinds of beads that may be placed on a String and the linear properties of the String itself are determined by its _string material_.
+The kinds of beads that may be placed on a [[String]] and the linear properties of the String itself are determined by its _string material_.
 
 For example, 
 
