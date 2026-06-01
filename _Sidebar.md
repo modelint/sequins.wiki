@@ -18,6 +18,7 @@
 + [[Beaded String]]
 + [[Curtain Diagram]]
 + [[Curtain Style]]
++ [[Element]]
 + [[Layout]]
 + [[Material]]
 + [[String]]
