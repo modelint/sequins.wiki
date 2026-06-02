@@ -4,9 +4,10 @@ The _canvas_ defines a drawing surface for [[Curtain Diagram]]s as well as any a
 
 The Canvas also defines a variety of measurements to position the Elements in a Curtain Diagram.
 
+[[images/canvas-10.png]]
+
 And any layout properties that can be applied to a Curtain Diagram as a whole are also included.
 
-[[images/canvas-10.png]]
 
 ### Identifiers
 1. ID
