@@ -1,4 +1,4 @@
-The _layout_ is intended to be a single instance specifying initial or default values applying to the overall diagram.
+The _canvas_ is intended to be a single instance specifying initial or default values applying to the overall diagram.
 
 [[images/layout-10.png]]
 
