@@ -12,7 +12,9 @@ A value like <B1>, <B2>, etc.
 
 **Type:** Bead ID -> Nominal
 
-#### Time
+#### Position
+
+
 
 The relative time at which the activity represented by a Bead occurs on a String chronology.  So this is not an aboslute time like a timestamp. Instead it is a simple chronological ordering.  This happens first, that happens next, etc.
 
