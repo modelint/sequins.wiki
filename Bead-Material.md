@@ -1,4 +1,4 @@
-_Bead material_ defines the kinds of beads available for use in a given [[Curtain Style]].
+_Bead material_ defines the kinds of [[Bead]]s available for use in a given [[Curtain Style]].
 
 For an xUML Sequence Diagram, for example, there is actually only one such bead and it represents the period of time when an instance of a state machine is in a particular state.  So for that Curtain Style, we would define the `state` Bead Material.
 
