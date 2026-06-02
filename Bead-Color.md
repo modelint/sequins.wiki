@@ -15,4 +15,4 @@ A color name is unique only for the same [[Bead Material]].
 
 Any descriptive name, keeping in mind that the goal is to associate a Bead Color with a graphical bead specification somewhere. In the xUML case, this will likely be a name constructed from two inputs, a class or relationship name and a state name. A string like `Door:OPENING` or `R53:Assigning` could serve as names.
 
-**Type:** Bead Color Name -> Name
+**Type:** Bead Color Name -> Descriptive Name
