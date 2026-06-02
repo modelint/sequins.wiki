@@ -6,11 +6,6 @@ A _bead_ is a graphical symbol, often as simple as a labeled rectangle, stacked 
 
 ### Attributes
 
-#### ID
-
-A value like <B1>, <B2>, etc.
-
-**Type:** Bead ID -> Nominal
 
 #### Natural position
 
