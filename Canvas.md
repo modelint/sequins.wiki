@@ -1,5 +1,7 @@
 The _canvas_ defines a drawing surface for Curtain Diagrams as well as any additional annotation, titles, title blocks and other non-Curtain Diagram content. A Curtain Diagrarm is then placed at some position within the Canvas.
 
+[[images/canvas-5.png]]
+
 The Canvas also defines a variety of measurements to position the Elements in a Curtain Diagram.
 
 And any layout properties that can be applied to a Curtain Diagram as a whole are also included.
