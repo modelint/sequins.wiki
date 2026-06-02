@@ -24,7 +24,7 @@ Example names might be: `Dark compact`, `Dark wide` and so forth.
 
 #### String gutter
 
-We specify a small vertical gap between bottom of the lowest text naming each String at the top of the diagram to the height where the Strings are projected downward. No String may intrude above this gutter.
+We specify a small vertical gap between bottom of the lowest text naming each String at the top of the diagram to the height where the Strings begin projecting downward. No String may intrude above this gutter.
 
 **Type:** Distance
 
