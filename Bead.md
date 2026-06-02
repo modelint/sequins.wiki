@@ -12,7 +12,11 @@ A value like <B1>, <B2>, etc.
 
 **Type:** Bead ID -> Nominal
 
-#### Position
+#### Natural position
+
+A value such as time that establishes the vertical distance from the 
+
+#### Compressed Position
 
 
 
