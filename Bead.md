@@ -1,4 +1,4 @@
-A _bead_ represents the placement of a Bead Specification at some relative time on a String.
+A _bead_ represents the placement of a Bead Color at some vertical sequence on a String.
 
 ### Identifiers
 1. ID
