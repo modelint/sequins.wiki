@@ -8,8 +8,10 @@ A _bead_ is a graphical symbol, often as simple as a labeled rectangle, stacked 
 
 #### Sequence
 
-As we stack Beads we number from 1 at the top incrementing sequentialy as we move down the Beaded String.
+Beads are sequenced from the top to bottom of a Beaded String.  The topmost Bead is numbered as 1 
+incrementing as we move down.
 
+**Type:** Sequence Number -> Positive Integer
 
 #### Natural position
 
