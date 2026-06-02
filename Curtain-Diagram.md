@@ -9,7 +9,7 @@ There is only one diagram output at a time, so the ID represents that diagram.
 
 #### Origin
 
-The upper left corner of the diagram is positioned relative to the overall [[Canvas]]. In this way we can leave whatever room is desired around the edges of the diagram for non-diagram text such as annotation, titles, and other metadata.
+The upper left corner of the diagram positioned relative to the overall [[Canvas]]. This value is derived from the Canvas top and left padding values.
 
 **Type:** Position
 
