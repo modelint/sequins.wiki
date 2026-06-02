@@ -10,15 +10,17 @@ And any layout properties that can be applied to a Curtain Diagram as a whole ar
 
 
 ### Identifiers
-1. ID
+1. Name
 
 ### Attributes
 
-#### ID
+#### Name
 
-There is only one instance, so we'll just use a standard ID such as L1.
+This name describes the purpose or usage of the Canvas so that it can be easily selected from a library of available Canvases.
 
-**Type:** Layout ID
+Example names might be: `Dark compact`, `Dark wide` and so forth.
+
+**Type:** Canvas Name -> Name
 
 #### Min bead separation
 
