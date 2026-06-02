@@ -1,4 +1,4 @@
-A _bead_ represents the placement of a Bead Color at some vertical sequence on a String.
+A _bead_ is a graphical symbol, often as simple as a labeled rectangle, stacked on a [[Beaded String]].  Our primary use case is the `state` [[Bead Material]] which represents entry and execution of some xUML state.
 
 ### Identifiers
 1. ID
