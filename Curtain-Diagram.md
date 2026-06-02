@@ -9,7 +9,7 @@ There is only one diagram output at a time, so the ID represents that diagram.
 
 #### ID
 
-There is only one instance, so this value is arbitrary. You can imagine it as a standard ID such as `CD1`.
+There is only one instance, so this value is arbitrary. For modeling purposes you can imagine it as a standard ID such as `CD1`.
 (curtain diagram 1)
 
 **Type:** Diagram ID
