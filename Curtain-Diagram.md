@@ -7,6 +7,13 @@ There is only one diagram output at a time, so the ID represents that diagram.
 
 ### Attributes
 
+#### ID
+
+There is only one instance, so this value is arbitrary. You can imagine it as a standard ID such as `CD1`.
+(curtain diagram 1)
+
+**Type:** Diagram ID
+
 #### Origin
 
 The upper left corner of the diagram positioned relative to the overall [[Canvas]]. This value is derived from the Canvas top and left padding values.
@@ -15,12 +22,6 @@ The upper left corner of the diagram positioned relative to the overall [[Canvas
 
 #### Size
 
-The full length and width of the diagram including any padding to the edge.
+You can imagine shrink-wrapping the boundaries to envelope all rendered Elements to get this rectangle.
 
 **Type:** Rect Size
-
-#### Padding
-
-The vertical and horizontal margins all around the drawn content to the edge of the drawing canvas.
-
-**Type:** Padding
