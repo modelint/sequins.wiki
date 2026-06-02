@@ -20,7 +20,7 @@ This name describes the purpose or usage of the Canvas so that it can be easily 
 
 Example names might be: `Dark compact`, `Dark wide` and so forth.
 
-**Type:** Canvas Name -> Name
+**Type:** Canvas Name -> Descriptive Name -> String
 
 #### Min bead separation
 
