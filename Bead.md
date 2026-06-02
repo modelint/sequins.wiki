@@ -6,6 +6,10 @@ A _bead_ is a graphical symbol, often as simple as a labeled rectangle, stacked 
 
 ### Attributes
 
+#### Sequence
+
+As we stack Beads we number from 1 at the top incrementing sequentialy as we move down the Beaded String.
+
 
 #### Natural position
 
