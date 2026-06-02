@@ -1,6 +1,6 @@
 _Bead material_ defines the kinds of [[Bead]]s available for use in a given [[Curtain Style]].
 
-For an xUML Sequence Diagram, for example, there is actually only one such bead and it represents the period of time when an instance of a state machine is in a particular state.  So for that Curtain Style, we would define the `state` Bead Material.
+For an xUML Sequence Diagram, for example, there is actually only one such type of Bead and it represents the period of time when an instance of a state machine is in a particular state.  So for that Curtain Style, we would define the `state` Bead Material.
 
 A bead is typically depicted as a filled retangle with text inside. But any other kind of shape could be specified. Also an image or an animation or any other media could be used instead.  The specific visualization will be configured in the model drawing layer such as [Tablet](https://github.com/modelint/tablet-svg).
 
