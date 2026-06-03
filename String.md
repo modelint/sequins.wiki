@@ -26,12 +26,12 @@ The absolute horizontal distance from the left edge of the diagram (not the Canv
 
 #### Y top
 
-The absolute vertical distance from the top edge of the diagram (not the Canvas) to the String.  For Strings that are not bounded, this value should coincide with the bottom of the **Canvas.String gutter**.
+The absolute vertical distance from the top edge of the diagram (not the Canvas) to the String.  For Strings that are not bounded, this value should coincide with the bottom of the **Canvas.String top gutter**.
 
 **Type:** Distance
 
 #### Y bottom
 
-The vertical distance from **Y top** to the bottom of the String. This value should be the same for all unbounded Strings and coinside with the bottom of the diagram.
+The vertical distance from **Y top** to the bottom of the String. This value should be the same for all unbounded Strings and coincide with the top of the *Canvas.String bottom cutter**.
 
 **Type:** Distance
