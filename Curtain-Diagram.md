@@ -25,3 +25,9 @@ The upper left corner of the diagram positioned relative to the overall [[Canvas
 You can imagine shrink-wrapping the boundaries to envelope all rendered Elements to get this rectangle.
 
 **Type:** Rect Size
+
+#### Thread color match
+
+If set, and there is an override is specified for the source [[String]], Use this color also to override the default [[Thread]] color. In this way all Threads emanating from the same String have matching colors that also match the String color.
+
+**Type:** Boolean
