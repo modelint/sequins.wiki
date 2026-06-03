@@ -22,9 +22,15 @@ Example names might be: `Dark compact`, `Dark wide` and so forth.
 
 **Type:** Canvas Name -> Descriptive Name -> String
 
-#### String gutter
+#### String top gutter
 
 We specify a small vertical gap between bottom of the lowest text naming each String at the top of the diagram to the height where the Strings begin projecting downward. No String may intrude above this gutter.
+
+**Type:** Distance
+
+#### String bottom gutter
+
+We specify a small vertical gap between the bottom of the lowest Element in the diagram to the bottom diagram boundary.
 
 **Type:** Distance
 
