@@ -20,6 +20,7 @@
 + [[Curtain Diagram]]
 + [[Curtain Style]]
 + [[Element]]
++ [[Layout]]
 + [[Material]]
 + [[String]]
 + [[String Color]]
