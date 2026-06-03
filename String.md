@@ -17,3 +17,15 @@ A unique value like <S1>, <S2> ...
 A relative location within the Diagram with the leftmost being 1 and incrementing rightward.
 
 **Type:** String Position -> Ordinal
+
+#### X
+
+The absolute horizontal distance from the left edge of the diagram (not the Canvas) to the String.
+
+**Type:** Distance
+
+#### Y top
+
+The absolute vertical distance from the top edge of the diagram (not the Canvas) to the String.  For Strings that are not bounded, this value should coincide with the bottom of the **Canvas.String gutter**.
+
+**Type:** Distance
