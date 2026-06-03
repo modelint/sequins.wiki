@@ -1,4 +1,4 @@
-The diagram _layout_ specifes spacing, margins, gutters, sizes and so forth to organize the relative sizing and spacing of [[Elements]]
+The diagram _layout_ specifes spacing, margins, gutters, sizes and so forth to organize the relative sizing and spacing of [[Element]]s.
 
 [[images/layout-10.png]]
 
