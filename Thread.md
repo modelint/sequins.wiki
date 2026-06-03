@@ -6,7 +6,8 @@ Visually, a Thread is simply a directional line pointing from a location on one 
 
 ### Identifiers
 1. ID
-2. From string + To string
+
+Note that **From string** and **To string** does not uniquely identify a string since multiple Threads may connect the same two Strings.
 
 ### Attributes
 
