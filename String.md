@@ -29,3 +29,9 @@ The absolute horizontal distance from the left edge of the diagram (not the Canv
 The absolute vertical distance from the top edge of the diagram (not the Canvas) to the String.  For Strings that are not bounded, this value should coincide with the bottom of the **Canvas.String gutter**.
 
 **Type:** Distance
+
+#### Y bottom
+
+The distance from **Y top** to the bottom of the String.
+
+**Type:** Distance
