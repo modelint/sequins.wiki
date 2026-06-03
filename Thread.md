@@ -5,11 +5,14 @@ In a typical xUML use case, a Thread represents a signal issued from some state,
 Visually, a Thread is simply a directional line pointing from a location on one String to a location on some other String.
 
 ### Identifiers
-1. From string + To string
+1. ID
+2. From string + To string
 
 ### Attributes
 
 #### Label
+
+Text that defines the meaning of the Thread.  If a Thread represents an asynchronous signal, for example, the Label could be the name of the signal or corresponding xUML event.
 
 **Type:** Thread Label
 
