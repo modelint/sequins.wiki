@@ -32,6 +32,6 @@ The absolute vertical distance from the top edge of the diagram (not the Canvas)
 
 #### Y bottom
 
-The distance from **Y top** to the bottom of the String.
+The vertical distance from **Y top** to the bottom of the String. This value should be the same for all unbounded Strings and coinside with the bottom of the diagram.
 
 **Type:** Distance
