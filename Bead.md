@@ -15,7 +15,7 @@ incrementing as we move down.
 
 #### Compressed depth
 
-This is the distance from the **Curtain.Rod height** to the Bead center computed such that order is preserved and no 
+This is the distance from the **Curtain.Rod height** to the Bead center computed such that order is preserved but space between Beads is minimized.
 
 Compressed depth yields a compact, legible diagram but sacrifices the true scale — equal absolute depths no longer line up at equal heights. In contrast, absolute depths yield accurate scale but can leave large empty vertical stretches.
 
