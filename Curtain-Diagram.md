@@ -26,6 +26,12 @@ You can imagine shrink-wrapping the boundaries to envelope all rendered Elements
 
 **Type:** Rect Size
 
+#### Rod
+
+This is the vertical distance from the top of the diagram to the height where all unbounded Strings begin to project downward.
+
+**Type:** Distance
+
 #### Compressed
 
 When compressed, we reduce the vertical spacing as much as possible using the Layout parameters and position Beads vertically using the **Bead.Compressed depth**. If uncompressed, we place Beads using the **Bead.Absolute depth**.
