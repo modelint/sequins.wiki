@@ -26,7 +26,7 @@ You can imagine shrink-wrapping the boundaries to envelope all rendered Elements
 
 **Type:** Rect Size
 
-#### Rod
+#### Rod height
 
 This is the vertical distance from the top of the diagram to the height where all unbounded Strings begin to project downward. It coincides with the bottom of the **Layout.String top gutter**.
 
