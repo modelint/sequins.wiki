@@ -28,7 +28,3 @@ For an xUML sequence diagram this depth is proportional to the duration elapsed 
 Instead we simply refer to the distance from the **Curtain.Rod height** to the Bead center.
 
 **Type:** Distance
-
-The relative time at which the activity represented by a Bead occurs on a String chronology.  So this is not an aboslute time like a timestamp. Instead it is a simple chronological ordering.  This happens first, that happens next, etc.
-
-**Type:** Chronological Order -> Ordinal
