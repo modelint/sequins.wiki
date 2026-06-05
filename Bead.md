@@ -23,13 +23,9 @@ A value such as time that establishes the vertical distance from the
 
 For an xUML sequence diagram this depth is proportional to the duration elapsed since the beginning of the scenario. Since a Bead represents the entry into some state, this is the relative time at which the state was entered. But this is a specific case and we don't use an actual time value since we may not, in fact, be drawing a sequence diagram and the bead may not represent a chronological event.
 
-Instead we simply refer to the distance from the top of the 
-
-, this distance is in linear proportion to the time that the state represented by the Bead is entered since the sequence begins (for all lifelines)
+Instead we simply refer to the distance from the Curtain.Rod height to the Bead center.
 
 **Type:** Distance
-
-
 
 The relative time at which the activity represented by a Bead occurs on a String chronology.  So this is not an aboslute time like a timestamp. Instead it is a simple chronological ordering.  This happens first, that happens next, etc.
 
