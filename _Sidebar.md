@@ -16,6 +16,7 @@
 + [[Bead to Bare String]]
 + [[Bead to Beaded String]]
 + [[Beaded String]]
++ [[Bounded String Material]]
 + [[Canvas]]
 + [[Curtain Diagram]]
 + [[Curtain Style]]
@@ -30,6 +31,7 @@
 + [[Thread from Bare String]]
 + [[Thread Material]]
 + [[Thread to Bead Gap]]
++ [[Unbounded String Material]]
 
 
 #### Relationships
