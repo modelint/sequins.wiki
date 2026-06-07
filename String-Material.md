@@ -27,11 +27,3 @@ There are various reasons why the same actor may need to appear in more than one
 A descriptive name such as `UI` or `Aircraft`. In an xUML sequence diagram, the name may correspond to a class, esternal enitity, or domain name.
 
 **Type:** String Spec Name
-
-#### Bounded
-
-Some Strings are unbounded in that they span the height of the diagram while others span a subset of the height.
-
-On a sequence diagram we may show that an instance is created at one point and then deleted later on.
-
-**Type:** Boolean
