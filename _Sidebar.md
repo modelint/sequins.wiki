@@ -27,6 +27,7 @@
 + [[String Color]]
 + [[String Material]]
 + [[Thread]]
++ [[Thread Color Match]]
 + [[Thread from Bead]]
 + [[Thread from Bare String]]
 + [[Thread Material]]
