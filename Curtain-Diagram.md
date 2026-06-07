@@ -37,9 +37,3 @@ This is the vertical distance from the top of the diagram to the height where al
 When compressed, we reduce the vertical spacing as much as possible using the Layout parameters and position Beads vertically using the **Bead.Compressed depth**. If uncompressed, we place Beads using the **Bead.Absolute depth**.
 
 **Type:** Boolean
-
-#### Thread color match
-
-If set, and there is an override is specified for the source [[String]], Use this color also to override the default [[Thread]] color. In this way all Threads emanating from the same String have matching colors that also match the String color.
-
-**Type:** Boolean
