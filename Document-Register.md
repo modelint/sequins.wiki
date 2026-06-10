@@ -30,7 +30,7 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [Sequins Diagram Layout Class Model](https://github.com/modelint/sequins/tree/main/documentation/mint.sequins.tn.1.pdf) | Leon Starr | 2026-5-9 | 2026-5-29 | 0.3.4 | Flatland | 1-99
+| 1   | [Sequins Diagram Layout Class Model](https://github.com/modelint/sequins/tree/main/documentation/mint.sequins.tn.1.pdf) | Leon Starr | 2026-5-9 | 2026-6-10 | 0.7.5 | Flatland | 1-99
 
 
 
