@@ -20,6 +20,7 @@
 + [[Canvas]]
 + [[Curtain Diagram]]
 + [[Curtain Style]]
++ [[Diagram Theme]]
 + [[Element]]
 + [[Layout]]
 + [[Material]]
