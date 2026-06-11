@@ -11,10 +11,15 @@ Inherited from [[String Setting]]: the targeted String Name, the discriminator (
 
 The side of the diagram the String is positioned against.
 
-**Type:** Side
+The values are either L (left) or R (right).
+
+**Type:** L_R
 
 #### Offset
 
 How far the String is shifted from the boundary, counted in String positions.
+
+0 aligns with the L or R boundary, -1 is one position to the left and 2 is two positions to the right, both relative to the
+stated boundary.
 
 **Type:** Integer
