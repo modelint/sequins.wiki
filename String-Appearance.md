@@ -5,7 +5,7 @@ Unlike a single fixed placement, a String Appearance may occupy **several** [[St
 ### Identifiers
 1. Name + Setting + Diagram theme
 
-Inherited from [[String Setting]]: the targeted String Name, the discriminator (`Setting` = `appearance`, of type `Color_Appearance`, for this subtype), and the owning [[Diagram Theme]].
+References [[String Setting]]: the targeted String Name, the discriminator (`Setting` = `appearance`, of type `Color_Appearance`, for this subtype), and the owning [[Diagram Theme]].
 
 ### Attributes
 
