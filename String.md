@@ -16,7 +16,7 @@ A unique value like <S1>, <S2> ...
 
 A relative location within the Diagram with the leftmost being 1 and incrementing rightward.
 
-**Type:** String Position -> Ordinal
+**Type:** String Number -> Ordinal
 
 #### X
 
