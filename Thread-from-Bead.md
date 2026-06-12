@@ -1,5 +1,7 @@
 A Thread that originates from a [[Bead]] is attached to that Bead with a fixed knot. So as the Bead moves up and down, the Thread moves with it.
 
+The originating Bead is recorded by [[R26]]. Because the Thread is tied to that Bead, it takes its depth from the Bead and does not specify a depth of its own (contrast [[Thread from Bare String]]).
+
 ### Identifiers
 1. ID
 
