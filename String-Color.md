@@ -1,4 +1,6 @@
-A kind of [[String Setting]] that maps the name of a [[String]] to a color. In this way we ensure that both the String and any [[Thread]]s emanating from the String have a matching color. This color overrides any graphics style defined for the associated String [[Material]].
+A kind of [[String Setting]] that maps the name of a [[String]] to a color. In this way we ensure that both the String and every [[Thread]] connected to it — at *either* endpoint, incoming or outgoing — take that matching color. This color overrides any graphics style defined for the associated String [[Material]].
+
+When a single Thread connects two String-Colored strings, the tie-break reverts to an emanate-only policy: the **source (`from`) string's** color wins.
 
 ### Identifiers
 1. Name + Setting + Diagram theme
@@ -9,6 +11,6 @@ References [[String Setting]]: the targeted String Name, the discriminator (`Set
 
 #### Color
 
-The color applied to the named String and its emanating Threads.
+The color applied to the named String and every Thread connected to it at either endpoint.
 
 **Type:** Color Name -> Name
